@@ -1,0 +1,13 @@
+terraform {
+  required_providers {
+    azurerm = {
+      source = "hashicorp/azurerm"
+      version = "4.44.0"
+    }
+  }
+}
+
+provider "azurerm" {
+    subscription_id = "e59b3be3-2cd8-493e-a182-a6b8da13eccc"
+  features {}
+}
